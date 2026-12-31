@@ -25,11 +25,17 @@ do this:
 
 ```shell
 nix-channel --add https://github.com/hpaluch/my-nixpkgs/archive/master.tar.gz hpaluch
-nix-channel --update
+nix-channel --update --tarball-ttl 0 hpaluch
 nix-channel --list
 
   # output:
   # hpaluch https://github.com/hpaluch/my-nixpkgs/archive/master.tar.gz
+
+nix-env -qa --file '<hpaluch>' # list packages in channel "hpaluch"
+
+  # output:
+  # clockres-0.2.0
+  # pil-git-scripts-0.99.2
 
 nix-env --install --file '<hpaluch>' clockres
 nix-env -q --description clockres
