@@ -24,10 +24,21 @@ Based on excellent guide from https://gist.github.com/nat-418/ce9b5e9f49c9695389
 do this:
 
 ```shell
-# TODO: verify these instructions:
 nix-channel --add https://github.com/hpaluch/my-nixpkgs/archive/master.tar.gz hpaluch
 nix-channel --update
-nix-env --install clockres
+nix-channel --list
+
+  # output:
+  # hpaluch https://github.com/hpaluch/my-nixpkgs/archive/master.tar.gz
+
+nix-env --install --file '<hpaluch>' clockres
+nix-env -q --description clockres
+
+  # output:
+  # clockres-0.2.0  Tool to print OS clock resolution for clock_gettime(2) call
+
+# run installed program:
+clockres
 ```
 
 # Resources
