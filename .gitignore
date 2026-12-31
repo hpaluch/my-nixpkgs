@@ -3,5 +3,5 @@
 *.bak
 *~
 # Nix
-result/
+result
 
