@@ -41,6 +41,12 @@ nix-env -q --description clockres
 clockres
 ```
 
+Same for other packages (`pil-git-scripts`, etc...):
+```shell
+# setup channel as shown above... and then:
+nix-env --install --file '<hpaluch>' pil-git-scripts
+```
+
 # Resources
 - intro to building Go package: https://nixos.org/manual/nixpkgs/stable/
 - nat-418's guides (very good!):

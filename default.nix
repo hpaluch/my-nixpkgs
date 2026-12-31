@@ -6,4 +6,5 @@ in
 
 {
   clockres = pkgs.callPackage ./pkgs/clockres/package.nix {};
+  pil-git-scripts = pkgs.callPackage ./pkgs/pil-git-scripts/package.nix {};
 }
